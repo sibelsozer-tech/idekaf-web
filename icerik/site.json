@@ -1,0 +1,187 @@
+{
+  "mod": "test",
+  "adres": "",
+  "taban": "/idekaf-web/",
+  "ad": "idekaf",
+  "unvan": "İdekaf",
+  "slogan": "İletişimde değişik kafalar",
+  "tanim": "Kamu kurumları, uluslararası kuruluşlar, yerel yönetimler ve kalkınma projeleri için iletişim yönetimi, kapasite geliştirme ve proje geliştirme.",
+  "kurulus": "2013",
+  "logo": "",
+  "eskiAdresler": {
+    "blog/": "yazilar/",
+    "home/": "",
+    "contact/": "iletisim/"
+  },
+  "iletisim": {
+    "eposta": "ide@idekaf.com.tr",
+    "telefon": "0 530 155 07 47",
+    "telefonUluslararasi": "+905301550747",
+    "whatsapp": "905301550747",
+    "sehir": "Ankara, Türkiye",
+    "sosyal": [
+      {
+        "ad": "LinkedIn",
+        "adres": "https://www.linkedin.com/company/idekaf-communication/"
+      },
+      {
+        "ad": "Vimeo",
+        "adres": "https://vimeo.com/idekaf"
+      },
+      {
+        "ad": "Facebook",
+        "adres": "https://www.facebook.com/idekaf.iletisim"
+      }
+    ]
+  },
+  "anasayfa": {
+    "giris": "Kurumların anlatacak işi çoktur, dinleyecek vakti olan azdır. Biz o işi, karşısındaki insanın anlayacağı hâle getiririz.",
+    "bizKimiz": [
+      "İdekaf 2013'te kuruldu. Kamu kurumları, uluslararası kuruluşlar ve kalkınma projeleriyle çalışıyoruz.",
+      "Bir projenin iletişimini stratejiden prodüksiyona kadar tek elden yürütür, kurum ekiplerine atölye ve eğitim verir, fikir aşamasındaki projeyi birlikte tasarlarız."
+    ],
+    "surec": {
+      "baslik": "Bir iş bizde nasıl yürür",
+      "adimlar": [
+        {
+          "ad": "Fikir",
+          "metin": "Kurumu ve derdini dinleriz. Proje henüz bir cümleyken yanında oluruz, birlikte tasarlarız."
+        },
+        {
+          "ad": "Strateji",
+          "metin": "Kime, neyi, hangi sırayla anlatacağımıza karar veririz. İletişim stratejisi ve takvim burada çıkar."
+        },
+        {
+          "ad": "İçerik",
+          "metin": "Kimliği, konsepti ve dili kurarız. Proje bir ada, bir sese ve bir görünüşe kavuşur."
+        },
+        {
+          "ad": "Prodüksiyon",
+          "metin": "Film, tasarım, yayın, etkinlik. Kâğıttaki fikir elle tutulur hâle gelir."
+        },
+        {
+          "ad": "Sahada",
+          "metin": "Atölye, eğitim ve pilot uygulamayla işi kurumun ekibine devreder, büyümesine eşlik ederiz."
+        }
+      ]
+    },
+    "oneCikan": "",
+    "kurumDuvari": true,
+    "alanlar": [
+      "Teknoloji",
+      "Savunma",
+      "Eğitim",
+      "Göç",
+      "Tarım",
+      "İstihdam",
+      "Yerel kalkınma"
+    ],
+    "zaman": [
+      {
+        "yil": "2009",
+        "olay": "sibelİNkalemi'nin ilk yazısı: \"Ben geldim...\""
+      },
+      {
+        "yil": "2013",
+        "olay": "İdekaf kuruldu."
+      },
+      {
+        "yil": "[yıl]",
+        "olay": "[Sibel Hanım ekleyecek: önemli bir iş ya da dönüm noktası]"
+      },
+      {
+        "yil": "[yıl]",
+        "olay": "[Sibel Hanım ekleyecek]"
+      },
+      {
+        "yil": "[yıl]",
+        "olay": "[Sibel Hanım ekleyecek]"
+      }
+    ]
+  },
+  "uzmanliklar": [
+    {
+      "ad": "İletişim yönetimi",
+      "ozet": "Kamu kurumları ve kalkınma projeleri için strateji, içerik, görsel tasarım ve proje iletişiminin uçtan uca yönetimi.",
+      "basliklar": [
+        "İletişim stratejisi",
+        "Kimlik ve konsept içerik",
+        "Marka ve proje görünürlüğü",
+        "Prodüksiyon"
+      ]
+    },
+    {
+      "ad": "Kapasite geliştirme",
+      "ozet": "Kurumların proje geliştirme, uygulama ve yönetim gücünü artıran danışmanlık, atölye ve eğitim programları.",
+      "basliklar": [
+        "İletişim atölyeleri ve kurumsal eğitim",
+        "Davranış değişikliği iletişimi",
+        "Kariyer planlaması",
+        "Ticarileşme"
+      ]
+    },
+    {
+      "ad": "Proje geliştirme",
+      "ozet": "Kuruma özgü projelerin fikirden uygulamaya kadar tasarlanması; dijital dönüşüm ve paydaş iş birliği modelleri.",
+      "basliklar": [
+        "Kurumsal proje tasarımı",
+        "Dijital dönüşüm",
+        "Paydaş yönetimi",
+        "Pilot uygulama ve ölçeklendirme"
+      ]
+    }
+  ],
+  "kurucu": {
+    "ad": "Sibel Sözer",
+    "unvan": "Kurucu, iletişim danışmanı",
+    "foto": "",
+    "giris": "Çocukken radyo tiyatrosu dinlerdim. Üniversitede radyo-televizyonu seçtim ve bu mesleğe büyük bir heyecanla girdim. Otuz yıla yakın süredir iletişimin içindeyim.",
+    "ozgecmis": [
+      "Dijital mecralara içerik üretiyor, kurumlara iletişim danışmanlığı yapıyor ve iletişim alanında eğitimler veriyorum.",
+      "[Özgeçmiş buraya gelecek: eğitim, çalıştığı kurumlar, öne çıkan işler. Ekip bu bölümü Sibel Hanım'ın özgeçmiş dosyasından yazar.]"
+    ],
+    "bireysel": {
+      "baslik": "Bireysel çalışmalarım",
+      "aciklama": "Kendi adıma yürüttüğüm danışmanlıklar ve eğitimler.",
+      "maddeler": [
+        {
+          "ad": "İletişim danışmanlığı",
+          "not": "[kapsamı Sibel Hanım yazacak]"
+        },
+        {
+          "ad": "Eğitim ve atölyeler",
+          "not": "[kapsamı Sibel Hanım yazacak]"
+        },
+        {
+          "ad": "Proje iletişimi danışmanlığı",
+          "not": "[kapsamı Sibel Hanım yazacak]"
+        }
+      ]
+    },
+    "sirket": {
+      "baslik": "İdekaf ile yaptıklarımız",
+      "aciklama": "Ekip olarak üstlendiğimiz kurumsal işler ve projeler.",
+      "baglantiMetni": "İşlerin tamamına bak"
+    },
+    "kalem": {
+      "baslik": "sibelİNkalemi",
+      "altbaslik": "zar tutmam tutanı da sevmem...",
+      "aciklama": "2009'dan beri tuttuğum kişisel yazılar: anılar, şehirler, yıl sonları, akla ve yüreğe dair notlar.",
+      "alintilar": [
+        {
+          "soz": "Bu işe aşığım.",
+          "yazi": "25+"
+        },
+        {
+          "soz": "Zar tutmam, tutanı da sevmem.",
+          "yazi": "sibelİNkalemi"
+        },
+        {
+          "soz": "İnsan kalbine inanırım ben.",
+          "yazi": "İnsan Kalbine İnanırım Ben"
+        }
+      ]
+    },
+    "sosyal": []
+  }
+}

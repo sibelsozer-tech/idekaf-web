@@ -1,0 +1,30 @@
+# Bu depo HERKESE ACIKTIR. Asagidakiler yalniz bu bilgisayarda durur, GitHub'a gitmez.
+
+# Ekibin ic talimatlari ve calisma notlari
+CLAUDE.md
+AGENTS.md
+BASLA-BENI-OKU.md
+CALISMA-GUNLUGU.md
+.claude/
+*.code-workspace
+
+# Kurulum notlari, kararlar, taslaklar, gorsel is emirleri
+kurulum/
+hafiza/
+
+# Tasarim: betikler ve DESIGN.md depoya girer; kaynak dosyalar ve kontrol ciktilari girmez
+tasarim/referans/
+tasarim/_kontrol/
+tasarim/_eski/
+tasarim/__pycache__/
+
+# Gizli bilgi
+.env
+.env.*
+
+# Isletim sistemi / arac artiklari
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+__pycache__/
